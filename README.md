@@ -68,6 +68,7 @@
 - [veraPDF](https://openpreservation.org/tools/verapdf/) - Verify compliance with PDF/A and PDF/UA specification (via Open Preservation Foundation).
 - [HTPBE?](https://htpbe.tech/) - A forensic tool that analyses the structural layer of a PDF to detect whether it has been modified since creation.
 - [ReflowPDF](https://reflowpdf.com/) - Browser-based PDF editor with structural content reflow, tagged PDF/UA and PDF/A exports validated by veraPDF.
+- [pdf-pii-bates-cli](https://github.com/hanzili/pdf-pii-bates-cli) - Zero-dependency Node.js CLI for offline PDF metadata, XMP, and FlateDecode stream PII auditing, SHA-256 chain-of-custody manifests, and deterministic Bates numbering plans.
 
 ## Datasets
 
