@@ -68,8 +68,7 @@
 - [veraPDF](https://openpreservation.org/tools/verapdf/) - Verify compliance with PDF/A and PDF/UA specification (via Open Preservation Foundation).
 - [HTPBE?](https://htpbe.tech/) - A forensic tool that analyses the structural layer of a PDF to detect whether it has been modified since creation.
 - [ReflowPDF](https://reflowpdf.com/) - Browser-based PDF editor with structural content reflow, tagged PDF/UA and PDF/A exports validated by veraPDF.
-  - [pdf-ua-inspector](https://github.com/utilvo/pdf-ua-inspector) - Zero-dependency MIT library and CLI inspecting ISO 32000-1, ISO 14289-1 (PDF/UA-1), and Matterhorn Protocol 1.1 accessibility checkpoints.
-
+- [pdf-ua-inspector](https://github.com/utilvo/pdf-ua-inspector) - Zero-dependency MIT library and CLI inspecting ISO 32000-1, ISO 14289-1 (PDF/UA-1), and Matterhorn Protocol 1.1 accessibility checkpoints.
 
 ## Datasets
 
