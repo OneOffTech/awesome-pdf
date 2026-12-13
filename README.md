@@ -56,6 +56,7 @@
 - [BentoPDF](https://www.bentopdf.com/) - A privacy-first, self-hostable PDF toolkit that manipulates, edits, merges and processes files entirely in the browser, with no server-side processing.
 - [PDF 2 EPUB](https://github.com/bernardotorres/pdf2epub) - Converts PDF to reflowable EPUB 3 compliant with EPUB Accessibility 1.1 and WCAG 2.2 AA.
 - [PDFluent](https://github.com/pdfluent/pdfluent-sdk) - Rust PDF SDK for rendering, extraction, forms, PDF/A, signatures and redaction, with bindings for Python, Node.js, .NET, Java, C and WebAssembly.
+- [Hyperrick/spotpdf](https://github.com/Hyperrick/spotpdf) - Python CLI and library to inspect, remove, rename, remap and convert spot colors in PDFs without rasterizing pages.
 
 ## Readers and viewers
 
