@@ -19,7 +19,7 @@ Evaluate G1–G4 in order. Record pass/fail with evidence (URL, HTTP status, quo
 G2 fails only for:
 
 - **Generic toolkits:** a suite of the usual operations (merge, split, compress, convert, rotate, watermark, sign), alone or among unrelated tools, with **no differentiator** (see below).
-- **Off-topic:** products whose main purpose isn't documents or PDF, where PDF is at most an export format (a Wix invoicing add-on, a colouring-pages site).
+- **Off-topic:** products whose main purpose isn't documents or PDF, where PDF is at most an export format (a Wix invoicing add-on). Look at what the product actually produces before deciding: a site whose core output is a printable PDF, such as a generator of colouring sheets or worksheets as vector PDFs, is a single-purpose tool, not off-topic.
 
 G2 does **not** fail for:
 
