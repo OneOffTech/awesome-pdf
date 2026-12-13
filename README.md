@@ -57,6 +57,7 @@
 - [PDF 2 EPUB](https://github.com/bernardotorres/pdf2epub) - Converts PDF to reflowable EPUB 3 compliant with EPUB Accessibility 1.1 and WCAG 2.2 AA.
 - [PDFluent](https://github.com/pdfluent/pdfluent-sdk) - Rust PDF SDK for rendering, extraction, forms, PDF/A, signatures and redaction, with bindings for Python, Node.js, .NET, Java, C and WebAssembly.
 - [Hyperrick/spotpdf](https://github.com/Hyperrick/spotpdf) - Python CLI and library to inspect, remove, rename, remap and convert spot colors in PDFs without rasterizing pages.
+- [Fullbleed](https://github.com/fullbleed-engine/fullbleed-official) - Python and Rust engine that generates invoices, reports and statements as PDF from static HTML and CSS.
 
 ## Readers and viewers
 
