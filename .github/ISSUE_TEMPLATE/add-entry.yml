@@ -1,0 +1,85 @@
+name: Add entry
+description: Suggest a library, command line tool, API, service or dataset for the list.
+title: "Add entry: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please read [what we accept](https://github.com/OneOffTech/awesome-pdf/blob/main/contributing.md#what-we-accept) first.
+        **Generic online PDF toolkits (merge, split, compress, convert, watermark) are not accepted.**
+
+  - type: input
+    id: name
+    attributes:
+      label: Name
+      placeholder: e.g. veraPDF
+    validations:
+      required: true
+
+  - type: input
+    id: link
+    attributes:
+      label: Link
+      description: Direct link to the project. No affiliate, tracking or redirect links.
+      placeholder: https://github.com/owner/repository
+    validations:
+      required: true
+
+  - type: dropdown
+    id: type
+    attributes:
+      label: Type
+      options:
+        - Library or command line tool
+        - Hosted service, API or website
+        - Dataset
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Parsers, OCR and extraction
+        - Creation and production
+        - Readers and viewers
+        - Validation and compliance
+        - Datasets
+    validations:
+      required: true
+
+  - type: input
+    id: licence
+    attributes:
+      label: Licence
+      description: Required for libraries, command line tools and datasets.
+      placeholder: e.g. MIT, Apache-2.0, CC-BY-4.0
+
+  - type: input
+    id: privacy
+    attributes:
+      label: Privacy policy URL
+      description: Required for hosted services and websites.
+
+  - type: input
+    id: terms
+    attributes:
+      label: Terms of service URL
+      description: Required for hosted services and websites.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: One neutral sentence ending with a period. See the [entry format](https://github.com/OneOffTech/awesome-pdf/blob/main/contributing.md#entry-format).
+      placeholder: Verify compliance with PDF/A and PDF/UA specifications.
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: affiliation
+    attributes:
+      label: Affiliation
+      options:
+        - label: I am the author of, or affiliated with, this project.
