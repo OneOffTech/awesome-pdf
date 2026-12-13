@@ -58,6 +58,7 @@
 - [PDFluent](https://github.com/pdfluent/pdfluent-sdk) - Rust PDF SDK for rendering, extraction, forms, PDF/A, signatures and redaction, with bindings for Python, Node.js, .NET, Java, C and WebAssembly.
 - [Hyperrick/spotpdf](https://github.com/Hyperrick/spotpdf) - Python CLI and library to inspect, remove, rename, remap and convert spot colors in PDFs without rasterizing pages.
 - [Fullbleed](https://github.com/fullbleed-engine/fullbleed-official) - Python and Rust engine that generates invoices, reports and statements as PDF from static HTML and CSS.
+- [Mibuw/miPDFsign-Community](https://github.com/Mibuw/miPDFsign-Community) - Windows tablet app that signs PDFs with handwritten signatures as PAdES, including qualified signatures via ID Austria.
 
 ## Readers and viewers
 
