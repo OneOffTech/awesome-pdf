@@ -2,9 +2,8 @@ name: Lint
 
 on:
   push:
-    paths:
-      - '**.md'
-      - '.github/workflows/lint.yml'
+    branches: 
+      - "main"
   pull_request:
     paths:
       - '**.md'
