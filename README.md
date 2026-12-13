@@ -69,6 +69,7 @@
 - [agentcooper/react-pdf-highlighter](https://github.com/agentcooper/react-pdf-highlighter) - Set of React components for PDF annotation.
 - [Sioyek](https://sioyek.info/) - PDF viewer with a focus on technical books and research papers (desktop app).
 - [DartPDF](https://github.com/ben-milanko/dart-pdf) - Open source PDF editor for Android, iOS, macOS, Windows, Linux and the web to annotate, fill forms and organize pages.
+- [PDF Dark](https://pdfdark.org) - Converts PDFs to dark mode in the browser.
 
 
 ## Validation and compliance
