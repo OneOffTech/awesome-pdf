@@ -46,6 +46,16 @@ Thanks for the suggestion. Could you provide:
 See the [requirements]({base}#requirements). This will be closed if there is no update within 14 days.
 ```
 
+## could-not-check
+
+Use with `needs-info` when the link responds but the product can't be loaded or tried.
+
+```
+Thanks for the suggestion. I wasn't able to review it: {what happened, e.g. "the site responds, but the tools did not load in the browser" or "trying it requires an account"}.
+
+Could you check that it works, or share how to try it (for example a demo or sample output)? This will be closed if there is no update within 14 days.
+```
+
 ## declined
 
 Pick one reason line.

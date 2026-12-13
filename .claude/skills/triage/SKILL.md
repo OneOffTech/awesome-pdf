@@ -46,17 +46,22 @@ For hosted services, fetch the homepage and look for privacy policy and terms li
 ## Procedure per submission
 
 1. Extract name, link, type, category, licence, privacy/terms URLs, description, affiliation. Old-template issues and PRs won't have all fields: infer from the body or diff.
-2. Resolve duplicates first across the whole batch (rubric → Duplicates), so paired issue/PR are handled together.
-3. Run gates G1–G4 in order with evidence. Stop at the first decisive failure.
-4. If G1–G4 pass, score the five criteria with a one-line justification each.
-5. Decide the outcome per rubric. Trust 0 or total 5–7 → `maintainer decision` with your recommendation. Then apply G5 as the rubric's "G5 timing" section says.
-6. Draft the reply from `replies.md`.
-7. For an **accepted issue** with no open PR for the same link: on branch `triage/<YYYY-MM-DD>` (create from `main` if missing), append the entry at the end of its section in `README.md`, run `npx awesome-lint@2.3.0 ./README.md`, and commit `Add {Name} (closes #{n})`. One commit per entry. If lint fails, revert that change and mark the item `maintainer decision` with the lint output. Do not push.
-8. Append the number to `.triage/state.json` (`{"processed": [..]}`) so an interrupted run resumes.
+2. Across the whole batch first:
+   - Resolve duplicates (rubric → Duplicates), so a paired issue and PR are handled together.
+   - Sort submissions into groups by capability (rubric → Groups). Include open items from earlier runs that are still undecided.
+3. Run gates G1–G4 in order with evidence. Stop at the first decisive failure. For G2, follow rubric → Scope exactly: only generic toolkits with no differentiator and off-topic products fail. Single-purpose tools and toolkits with a differentiator go on to scoring.
+4. If the link responds but the product doesn't load or can't be tried, stop: the outcome is `needs-info` with the `could-not-check` reply. Say exactly what failed.
+5. If G1–G4 pass, score the five criteria with a one-line justification each.
+6. Decide the outcome per rubric. Trust 0 or total 5–7 → `maintainer decision` with your recommendation. Single-purpose tools and differentiated toolkits are always a `maintainer decision`.
+7. For every outcome that would be `declined` (from G2 or a low score), run rubric → Before declining. Compare against `README.md` and against the accept recommendations you've made in this run. If a rule applies, change the outcome to `maintainer decision` and name the conflicting entry, submission or group.
+8. Apply G5 as rubric → G5 timing says.
+9. Draft the reply from `replies.md`.
+10. For an **accepted issue** with no open PR for the same link: on branch `triage/<YYYY-MM-DD>` (create from `main` if missing), append the entry at the end of its section in `README.md`, run `npx awesome-lint@2.3.0 ./README.md`, and commit `Add {Name} (closes #{n})`. One commit per entry. If lint fails, revert that change and mark the item `maintainer decision` with the lint output. Do not push.
+11. Append the number to `.triage/state.json` (`{"processed": [..]}`) so an interrupted run resumes.
 
 ## Report
 
-Write `.triage/<YYYY-MM-DD>-<mode>.md` (append a counter if it exists). Start with a summary table, then one section per item:
+Write `.triage/<YYYY-MM-DD>-<mode>.md` (append a counter if it exists). Start with a summary table, then a **Groups** section listing each group with its members, their scores and your pick, then one section per item:
 
 ```markdown
 | # | Kind | Name | Outcome | Label |
@@ -75,6 +80,13 @@ Reply:
 > ...
 ```
 
-End the report with the commands the user can run, grouped by label, for example `gh issue edit 123 --add-label triage:declined` and `gh issue close 123 --comment-file ...`, plus the branch to push if commits were made. In `backlog` mode, group all declined items under one bulk section.
+End the report with the commands the user can run, grouped by label, plus the branch to push if commits were made. In `backlog` mode, group all declined items under one bulk section.
+
+Write commands for **PowerShell** (the maintainer's shell), in `powershell` code fences:
+
+- Always post replies with `--body-file .triage/replies/<n>.md`. Never pass the reply text as an argument: Windows PowerShell 5.1 mangles quotes in multi-line arguments to native programs, and bash `$(cat ...)` doesn't work.
+- Closing with a reply is two commands: `gh issue comment 123 --body-file .triage/replies/123.md` then `gh issue close 123` (`gh pr ...` for pull requests).
+- Bulk actions use `foreach ($n in @(1, 2, 3)) { ... }`, not bash `for ... do ... done`.
+- Leave out command sections that have no items.
 
 Finish by telling the user the report path, counts per outcome, items that need their decision, and whether the run stopped early on the rate limit.

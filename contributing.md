@@ -24,7 +24,14 @@ quality to benefit the project. Respect the maintainer's decision, and do not be
 
 Libraries, command line tools, APIs, specialised services and datasets for working with PDF, which do something distinctive or technically interesting.
 
-We do **not** accept generic online PDF toolkits, i.e. websites offering the usual set of merge, split, compress, convert, rotate or watermark utilities, unless they offer a capability that is not otherwise available in the list.
+Single-purpose tools are welcome too, for example a converter for a specific format or a utility for one print or archiving task. They are reviewed on how useful they are compared to what is already listed.
+
+We do **not** accept:
+
+- **Generic online PDF toolkits**, i.e. websites offering the usual set of merge, split, compress, convert, rotate or watermark utilities, unless they stand out: for example by being open source, working offline, or offering a capability that is not otherwise available in the list.
+- **Products that are not mainly about PDF**, where PDF is only an export format.
+
+Similar submissions, such as several HTML to PDF APIs, are reviewed together, so a decision may take longer while we compare them.
 
 Submitting your own project is fine. Please tick the affiliation box in the form, it helps the review.
 
