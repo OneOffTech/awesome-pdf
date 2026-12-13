@@ -5,6 +5,10 @@ on:
     paths:
       - '**.md'
       - '.github/workflows/lint.yml'
+  pull_request:
+    paths:
+      - '**.md'
+      - '.github/workflows/lint.yml'
 
 jobs:
   lint:
