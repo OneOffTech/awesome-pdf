@@ -64,6 +64,7 @@
 - [ExhibitPrep](https://www.exhibitprep.app) - Stamps exhibit labels on PDFs for court filings and merges them into one file with a table of contents, bookmarks and Bates numbers.
 - [FZ-Labz/pdf-watermark](https://github.com/FZ-Labz/pdf-watermark) - Windows app and CLI that adds recipient-specific text watermarks to PDFs, producing a separate set per recipient.
 - [Play Color by Number](https://playcolorbynumber.com/printable-color-by-number) - Generates printable vector PDF color-by-number sheets, math worksheets and bead templates in the browser, with a colorblind-friendly key.
+- [OnePdf](https://recursiveai.org/onepdf/) - Pure C# library for .NET that opens and repairs PDFs, extracts text in reading order, edits, fills forms, redacts, signs, converts to and writes PDF/A, writes PDF/UA, and lays out new documents.
 
 ## Readers and viewers
 
