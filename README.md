@@ -38,6 +38,7 @@
 - [LiteParse](https://github.com/run-llama/liteparse) - An open-source standalone PDF parser that provides spatial text parsing with bounding boxes, without proprietary LLM features or cloud dependencies.
 - [PDF Oxide](https://github.com/yfedoseev/pdf_oxide) - Fast Rust PDF library and CLI for text and image extraction and markdown conversion, with bindings for Python, Go, JS, .NET, Java, PHP, Ruby, and WASM.
 - [pdfmux](https://github.com/NameetP/pdfmux) - Python PDF-to-Markdown extraction library with per-page confidence scoring and self-healing fallback.
+- [DataRelay PDF Text Extractor](https://apify.com/datarelay/pdf-text-extractor) - Hosted API that extracts plain text, Markdown, tables, metadata and page-numbered chunks for RAG from text-based PDFs given by URL, billed per extracted PDF.
 
 
 ## Creation and production
