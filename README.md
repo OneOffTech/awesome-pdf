@@ -38,7 +38,7 @@
 - [LiteParse](https://github.com/run-llama/liteparse) - An open-source standalone PDF parser that provides spatial text parsing with bounding boxes, without proprietary LLM features or cloud dependencies.
 - [PDF Oxide](https://github.com/yfedoseev/pdf_oxide) - Fast Rust PDF library and CLI for text and image extraction and markdown conversion, with bindings for Python, Go, JS, .NET, Java, PHP, Ruby, and WASM.
 - [pdfmux](https://github.com/NameetP/pdfmux) - Python PDF-to-Markdown extraction library with per-page confidence scoring and self-healing fallback.
-
+- [ReadHandwriting](https://readhandwriting.com/) - Batch handwriting-to-text OCR workspace that splits scanned PDFs locally in the browser and exports ordered editable Word (.docx) files with `[unclear]` proofreading markers (free Page 1 preview, pay-once pack).
 
 ## Creation and production
 
