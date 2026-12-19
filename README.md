@@ -81,6 +81,7 @@
 - [ReflowPDF](https://reflowpdf.com/) - Browser-based PDF editor with structural content reflow, tagged PDF/UA and PDF/A exports validated by veraPDF.
 - [Mibuw/miPDFvalidator](https://github.com/Mibuw/miPDFvalidator) - Web UI and REST API to validate PAdES, XAdES, CAdES and ASiC electronic signatures using the EU DSS library.
 - [Preflighter](https://preflighter.app) - Browser-based preflight and soft proof for print PDFs with color separations, overprint preview and total ink coverage heatmap.
+- [TrimGuard KDP](https://trimguard.deepfundai.com/) - Client-side Amazon KDP paperback interior PDF preflight and lossless Form XObject auto-fixer for 3-side bleed, 5-tier mirrored gutters, and pixel-level Live Element Margin checks (zero uploads, zero rasterization, zero crop marks).
 
 ## Datasets
 
