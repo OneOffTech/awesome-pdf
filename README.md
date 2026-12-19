@@ -38,6 +38,7 @@
 - [LiteParse](https://github.com/run-llama/liteparse) - An open-source standalone PDF parser that provides spatial text parsing with bounding boxes, without proprietary LLM features or cloud dependencies.
 - [PDF Oxide](https://github.com/yfedoseev/pdf_oxide) - Fast Rust PDF library and CLI for text and image extraction and markdown conversion, with bindings for Python, Go, JS, .NET, Java, PHP, Ruby, and WASM.
 - [pdfmux](https://github.com/NameetP/pdfmux) - Python PDF-to-Markdown extraction library with per-page confidence scoring and self-healing fallback.
+- [Acquill Bank Statement PDF to CSV](https://acquill.com/free-tools/bank-statement-to-csv) - Converts text-based bank and credit card statement PDFs to CSV in the browser with pdf.js, checking each row against the statement's running balance and printed totals, with layouts for Excel, QuickBooks Online and Xero.
 
 
 ## Creation and production
