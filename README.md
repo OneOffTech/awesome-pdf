@@ -81,6 +81,7 @@
 - [ReflowPDF](https://reflowpdf.com/) - Browser-based PDF editor with structural content reflow, tagged PDF/UA and PDF/A exports validated by veraPDF.
 - [Mibuw/miPDFvalidator](https://github.com/Mibuw/miPDFvalidator) - Web UI and REST API to validate PAdES, XAdES, CAdES and ASiC electronic signatures using the EU DSS library.
 - [Preflighter](https://preflighter.app) - Browser-based preflight and soft proof for print PDFs with color separations, overprint preview and total ink coverage heatmap.
+- [TagLint](https://taglint.com/pdf-accessibility-checker) - Browser-local Web Worker utility for PDF/UA triage and batch remediation covering 18/87 machine-testable Matterhorn Protocol 1.1 failure conditions plus 3 advisory checks and a 47-item manual checklist, with SHA-256 audit logs before PAC 2026 or veraPDF sign-off.
 
 ## Datasets
 
