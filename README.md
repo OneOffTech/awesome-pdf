@@ -72,6 +72,7 @@
 - [Sioyek](https://sioyek.info/) - PDF viewer with a focus on technical books and research papers (desktop app).
 - [DartPDF](https://github.com/ben-milanko/dart-pdf) - Open source PDF editor for Android, iOS, macOS, Windows, Linux and the web to annotate, fill forms and organize pages.
 - [PDF Dark](https://pdfdark.org) - Converts PDFs to dark mode in the browser.
+- [Book Conqueror](https://bookconqueror.com) - Native macOS reader for book-length PDFs that saves highlights in the file and exports them to Markdown, Obsidian, Logseq and Readwise (closed source).
 
 
 ## Validation and compliance
