@@ -64,6 +64,7 @@
 - [ExhibitPrep](https://www.exhibitprep.app) - Stamps exhibit labels on PDFs for court filings and merges them into one file with a table of contents, bookmarks and Bates numbers.
 - [FZ-Labz/pdf-watermark](https://github.com/FZ-Labz/pdf-watermark) - Windows app and CLI that adds recipient-specific text watermarks to PDFs, producing a separate set per recipient.
 - [Play Color by Number](https://playcolorbynumber.com/printable-color-by-number) - Generates printable vector PDF color-by-number sheets, math worksheets and bead templates in the browser, with a colorblind-friendly key.
+- [pdf-print-calibration-ruler](https://github.com/poirot1226/pdf-print-calibration-ruler) - JavaScript utility for pdf-lib that adds 1:1 PostScript inch and millimeter rulers plus coin verification circles to printable PDFs.
 
 ## Readers and viewers
 
