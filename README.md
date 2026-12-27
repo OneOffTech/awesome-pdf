@@ -81,6 +81,7 @@
 - [ReflowPDF](https://reflowpdf.com/) - Browser-based PDF editor with structural content reflow, tagged PDF/UA and PDF/A exports validated by veraPDF.
 - [Mibuw/miPDFvalidator](https://github.com/Mibuw/miPDFvalidator) - Web UI and REST API to validate PAdES, XAdES, CAdES and ASiC electronic signatures using the EU DSS library.
 - [Preflighter](https://preflighter.app) - Browser-based preflight and soft proof for print PDFs with color separations, overprint preview and total ink coverage heatmap.
+- [TagBinder](https://tagbinder.com) - Adds tags for headings, lists, tables, form fields and images to PDFs, makes scanned pages searchable, and includes a PDF/UA-1 check report with the pages to review for each file.
 
 ## Datasets
 
