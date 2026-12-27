@@ -64,6 +64,7 @@
 - [ExhibitPrep](https://www.exhibitprep.app) - Stamps exhibit labels on PDFs for court filings and merges them into one file with a table of contents, bookmarks and Bates numbers.
 - [FZ-Labz/pdf-watermark](https://github.com/FZ-Labz/pdf-watermark) - Windows app and CLI that adds recipient-specific text watermarks to PDFs, producing a separate set per recipient.
 - [Play Color by Number](https://playcolorbynumber.com/printable-color-by-number) - Generates printable vector PDF color-by-number sheets, math worksheets and bead templates in the browser, with a colorblind-friendly key.
+- [ihatepdf.si](https://ihatepdf.si/) - Browser toolkit that merges, splits, compresses, signs and redacts PDFs inside the tab, with a target-size compressor that stops at 72 DPI and a page explaining how to verify in the network panel that no request carries a file.
 
 ## Readers and viewers
 
