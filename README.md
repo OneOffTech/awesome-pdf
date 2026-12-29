@@ -81,6 +81,7 @@
 - [ReflowPDF](https://reflowpdf.com/) - Browser-based PDF editor with structural content reflow, tagged PDF/UA and PDF/A exports validated by veraPDF.
 - [Mibuw/miPDFvalidator](https://github.com/Mibuw/miPDFvalidator) - Web UI and REST API to validate PAdES, XAdES, CAdES and ASiC electronic signatures using the EU DSS library.
 - [Preflighter](https://preflighter.app) - Browser-based preflight and soft proof for print PDFs with color separations, overprint preview and total ink coverage heatmap.
+- [PDFUAFix](https://pdfuafix.com/pdf-accessibility-checker-mac/) - Online wrapper for official veraPDF 1.28.2 that runs no-account ISO 14289-1 (PDF/UA-1) clause checks on uploaded PDFs processed in server memory and cleared on download or after 30 minutes, with optional one-time page packs ($4.99 to $24.99) for deterministic mechanical patching of already-tagged Word and InDesign PDFs.
 
 ## Datasets
 
