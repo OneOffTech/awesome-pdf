@@ -81,6 +81,7 @@
 - [ReflowPDF](https://reflowpdf.com/) - Browser-based PDF editor with structural content reflow, tagged PDF/UA and PDF/A exports validated by veraPDF.
 - [Mibuw/miPDFvalidator](https://github.com/Mibuw/miPDFvalidator) - Web UI and REST API to validate PAdES, XAdES, CAdES and ASiC electronic signatures using the EU DSS library.
 - [Preflighter](https://preflighter.app) - Browser-based preflight and soft proof for print PDFs with color separations, overprint preview and total ink coverage heatmap.
+- [DocSanitize by SoloFlowOS](https://docsanitize.soloflowos.com/) - Open-source, offline browser utility that strips PDF Info dictionaries, XMP metadata, PieceInfo, markup annotations, and incremental-save history with reachability GC and read-back verification.
 
 ## Datasets
 
