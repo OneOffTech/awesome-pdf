@@ -72,6 +72,7 @@
 - [Sioyek](https://sioyek.info/) - PDF viewer with a focus on technical books and research papers (desktop app).
 - [DartPDF](https://github.com/ben-milanko/dart-pdf) - Open source PDF editor for Android, iOS, macOS, Windows, Linux and the web to annotate, fill forms and organize pages.
 - [PDF Dark](https://pdfdark.org) - Converts PDFs to dark mode in the browser.
+- [Scroll+ Two-Column PDF to One Column](https://scrollplus.app/en/two-column-pdf-to-one-column/) - Free client-side browser tool that reflows two-column text PDFs into a single column and exports EPUB or plain text without uploading the file.
 
 
 ## Validation and compliance
